@@ -1,0 +1,10 @@
+src/*.o
+*.o
+
+splitwise
+splitwise.exe
+
+build/
+
+.DS_Store
+Thumbs.db
