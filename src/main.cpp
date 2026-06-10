@@ -39,7 +39,7 @@ int main(){
 
     //INPUT
     Group group;
-    cout<<"Enter groups members (comma seperated):\n";
+    cout<<"Enter group members (comma seperated):\n";
     string memberInput;
     getline(cin, memberInput);
     for(const auto& m:seperate(memberInput)){
