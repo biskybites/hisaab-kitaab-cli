@@ -1,8 +1,8 @@
 src/*.o
 *.o
 
-splitwise
-splitwise.exe
+hisaab_kitaab
+hisaab-kitaab.exe
 
 build/
 
